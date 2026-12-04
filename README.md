@@ -48,6 +48,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0020-valid-parentheses) |
+| [0058-length-of-last-word](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0058-length-of-last-word) |
 | [0383-ransom-note](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0383-ransom-note) |
 | [0556-next-greater-element-iii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0556-next-greater-element-iii) |
 | [0844-backspace-string-compare](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0844-backspace-string-compare) |
