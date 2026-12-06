@@ -11,6 +11,7 @@ My LeetCode solutions in C++
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0067-add-binary) |
 | [0191-number-of-1-bits](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0191-number-of-1-bits) |
 ## Array
 |  |
@@ -42,6 +43,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0002-add-two-numbers](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0007-reverse-integer) |
+| [0067-add-binary](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0067-add-binary) |
 | [0556-next-greater-element-iii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0556-next-greater-element-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -50,6 +52,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0020-valid-parentheses](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0067-add-binary) |
 | [0383-ransom-note](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0383-ransom-note) |
 | [0556-next-greater-element-iii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0556-next-greater-element-iii) |
 | [0844-backspace-string-compare](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0844-backspace-string-compare) |
@@ -81,6 +84,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0059-spiral-matrix-ii) |
+| [0067-add-binary](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1920-build-array-from-permutation) |
