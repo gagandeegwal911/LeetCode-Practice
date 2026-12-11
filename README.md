@@ -27,6 +27,7 @@ My LeetCode solutions in C++
 | [0090-subsets-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0090-subsets-ii) |
 | [0200-number-of-islands](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0239-sliding-window-maximum) |
+| [0322-coin-change](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0322-coin-change) |
 | [0485-max-consecutive-ones](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0503-next-greater-element-ii) |
@@ -282,6 +283,7 @@ My LeetCode solutions in C++
 | [0112-path-sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0322-coin-change) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0841-keys-and-rooms) |
@@ -304,4 +306,16 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0090-subsets-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
