@@ -21,6 +21,7 @@ My LeetCode solutions in C++
 | [0015-3sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0018-4sum) |
 | [0059-spiral-matrix-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0074-search-a-2d-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0084-largest-rectangle-in-histogram) |
@@ -228,6 +229,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0200-number-of-islands) |
 ## Counting
@@ -309,6 +311,7 @@ My LeetCode solutions in C++
 ## Dynamic Programming
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0064-minimum-path-sum) |
 | [0322-coin-change](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0322-coin-change) |
 ## Knapsack Problem
 |  |
