@@ -7,6 +7,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0004-median-of-two-sorted-arrays) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0191-number-of-1-bits](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0191-number-of-1-bits) |
 ## Bit Manipulation
 |  |
@@ -26,6 +27,7 @@ My LeetCode solutions in C++
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0090-subsets-ii) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0200-number-of-islands](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0239-sliding-window-maximum) |
 | [0322-coin-change](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0322-coin-change) |
@@ -242,6 +244,7 @@ My LeetCode solutions in C++
 | [0100-same-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0144-binary-tree-preorder-traversal) |
@@ -269,6 +272,7 @@ My LeetCode solutions in C++
 | [0100-same-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0144-binary-tree-preorder-traversal) |
@@ -321,4 +325,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0322-coin-change) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
