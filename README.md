@@ -15,6 +15,7 @@ My LeetCode solutions in C++
 | [0067-add-binary](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0067-add-binary) |
 | [0090-subsets-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0090-subsets-ii) |
 | [0191-number-of-1-bits](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0338-counting-bits) |
 ## Array
 |  |
 | ------- |
@@ -317,6 +318,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0064-minimum-path-sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0064-minimum-path-sum) |
 | [0322-coin-change](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0338-counting-bits) |
 ## Knapsack Problem
 |  |
 | ------- |
