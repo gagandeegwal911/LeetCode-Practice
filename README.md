@@ -16,6 +16,7 @@ My LeetCode solutions in C++
 | [0090-subsets-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0090-subsets-ii) |
 | [0191-number-of-1-bits](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0191-number-of-1-bits) |
 | [0338-counting-bits](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0338-counting-bits) |
+| [0693-binary-number-with-alternating-bits](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0693-binary-number-with-alternating-bits) |
 ## Array
 |  |
 | ------- |
