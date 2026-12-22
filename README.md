@@ -56,6 +56,7 @@ My LeetCode solutions in C++
 | [0007-reverse-integer](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0070-climbing-stairs) |
 | [0556-next-greater-element-iii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0556-next-greater-element-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -228,6 +229,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0004-median-of-two-sorted-arrays) |
+| [0069-sqrtx](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0074-search-a-2d-matrix) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Prefix Sum
@@ -360,4 +362,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
