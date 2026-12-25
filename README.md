@@ -30,6 +30,7 @@ My LeetCode solutions in C++
 | [0084-largest-rectangle-in-histogram](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0119-pascals-triangle-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0119-pascals-triangle-ii) |
 | [0200-number-of-islands](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0239-sliding-window-maximum) |
 | [0322-coin-change](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0322-coin-change) |
@@ -335,6 +336,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0064-minimum-path-sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0070-climbing-stairs) |
+| [0119-pascals-triangle-ii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0119-pascals-triangle-ii) |
 | [0322-coin-change](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0338-counting-bits) |
 ## Knapsack Problem
