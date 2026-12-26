@@ -50,6 +50,7 @@ My LeetCode solutions in C++
 | [1920-build-array-from-permutation](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1920-build-array-from-permutation) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [3842-toggle-light-bulbs](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -100,6 +101,7 @@ My LeetCode solutions in C++
 | [0015-3sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0018-4sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0977-squares-of-a-sorted-array) |
+| [3842-toggle-light-bulbs](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
@@ -108,6 +110,7 @@ My LeetCode solutions in C++
 | [0682-baseball-game](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1920-build-array-from-permutation) |
+| [3842-toggle-light-bulbs](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -136,6 +139,7 @@ My LeetCode solutions in C++
 | [0496-next-greater-element-i](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
+| [3842-toggle-light-bulbs](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
