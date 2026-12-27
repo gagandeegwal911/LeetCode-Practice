@@ -63,6 +63,7 @@ My LeetCode solutions in C++
 | [0556-next-greater-element-iii](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0556-next-greater-element-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [3894-traffic-signal-color](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -77,6 +78,7 @@ My LeetCode solutions in C++
 | [1844-replace-all-digits-with-characters](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [3894-traffic-signal-color](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -111,6 +113,7 @@ My LeetCode solutions in C++
 | [0844-backspace-string-compare](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1920-build-array-from-permutation) |
 | [3842-toggle-light-bulbs](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
