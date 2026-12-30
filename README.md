@@ -49,6 +49,7 @@ My LeetCode solutions in C++
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1920-build-array-from-permutation](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1920-build-array-from-permutation) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3842-toggle-light-bulbs](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Math
@@ -77,6 +78,7 @@ My LeetCode solutions in C++
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3894-traffic-signal-color](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
@@ -142,6 +144,7 @@ My LeetCode solutions in C++
 | [0496-next-greater-element-i](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -259,6 +262,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Tree
 |  |
 | ------- |
