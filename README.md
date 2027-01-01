@@ -244,6 +244,7 @@ My LeetCode solutions in C++
 | [0004-median-of-two-sorted-arrays](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0278-first-bad-version) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Prefix Sum
 |  |
@@ -394,4 +395,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/gagandeegwal911/LeetCode-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
